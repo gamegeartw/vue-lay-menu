@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-demo
+.remember
+.playwright-mcp
+.DS_Store
+*.log
+*.tgz

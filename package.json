@@ -1,0 +1,79 @@
+{
+  "name": "vue-lay-menu",
+  "version": "0.1.0",
+  "description": "Vue 3 admin layout for layui-vue with side, top, and mixed menus, tabbed pages, themes, page guides, and three languages",
+  "license": "MIT",
+  "author": "gamegeartw",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gamegeartw/vue-lay-menu.git"
+  },
+  "bugs": "https://github.com/gamegeartw/vue-lay-menu/issues",
+  "homepage": "https://github.com/gamegeartw/vue-lay-menu#readme",
+  "keywords": [
+    "vue",
+    "vue3",
+    "layui",
+    "layui-vue",
+    "layuimini",
+    "admin",
+    "admin-dashboard",
+    "admin-template",
+    "layout",
+    "menu",
+    "tabs",
+    "i18n",
+    "typescript",
+    "vite"
+  ],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vite build -c vite.lib.config.ts && vue-tsc -p tsconfig.lib.json",
+    "build:demo": "vite build",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@layui/layui-vue": "^2.23.3",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "jsdom": "^29.1.1",
+    "pinia": "^4.1.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7",
+    "vue-tsc": "^3.4.4"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY_NOTICES.md",
+    "README.zh-TW.md",
+    "README.zh-CN.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "types": "./dist/types/index.d.ts",
+  "peerDependencies": {
+    "@layui/layui-vue": "^2.23.3",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  }
+}

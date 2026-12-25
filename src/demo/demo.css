@@ -1,0 +1,18 @@
+body { margin: 0; }
+.demo-card { padding: 20px; background: #fff; border-radius: 2px; line-height: 1.8; }
+.demo-card h1 { margin: 0 0 12px; font-size: 18px; }
+.demo-card table { width: 100%; border-collapse: collapse; }
+.demo-card :is(th, td) { padding: 8px 12px; border: 1px solid #eee; text-align: left; }
+.demo-card a { color: var(--global-primary-color); }
+.demo-card label { display: block; margin-bottom: 14px; }
+.demo-user { padding: 0 8px; white-space: nowrap; }
+.demo-settings h2 { margin: 24px 0 8px; font-size: 16px; font-weight: 500; }
+.demo-settings small { display: block; color: #666; }
+.demo-settings code { font: 13px/1.6 Menlo, Consolas, monospace; white-space: nowrap; }
+.demo-settings pre { margin: 8px 0 0; padding: 15px; overflow: auto; background: #fafafa; font: 13px/1.6 Menlo, Consolas, monospace; }
+.demo-settings .is-changed { color: var(--global-primary-color); font-weight: 600; }
+.demo-settings td:first-child { white-space: nowrap; }
+.demo-scroll { overflow-x: auto; }
+.demo-copy { padding: 5px 16px; border: 1px solid #ddd; border-radius: 2px; background: #fff; font: inherit; cursor: pointer; }
+.demo-settings ol { padding-left: 24px; }
+.demo-settings ol li { list-style: decimal; }

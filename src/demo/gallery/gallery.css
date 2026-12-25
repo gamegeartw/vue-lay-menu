@@ -1,0 +1,44 @@
+.gallery { display: flex; align-items: flex-start; gap: 15px; }
+.gallery :is(nav, .gallery-groups, header, .gallery-source) > button { font: inherit; cursor: pointer; }
+.gallery-index { position: sticky; top: 0; flex: none; width: 200px; max-height: calc(100vh - 160px); display: flex; flex-direction: column; background: #fff; border-radius: 2px; }
+.gallery-index input { margin: 10px; padding: 7px 10px; border: 1px solid #ddd; border-radius: 2px; font: inherit; }
+.gallery-index nav { overflow: auto; padding-bottom: 10px; }
+.gallery-index strong { display: block; padding: 10px 12px 4px; color: #666; font-weight: 400; }
+.gallery-index nav button { display: block; width: 100%; padding: 6px 12px 6px 20px; border: 0; background: none; text-align: left; }
+.gallery-index nav button:hover { color: var(--global-primary-color); background: #f6f6f6; }
+.gallery-item > header small, .gallery-index small { margin-left: 6px; color: #767676; font-size: 12px; font-weight: 400; }
+.gallery-main { flex: 1; min-width: 0; }
+.gallery-groups { display: flex; flex-wrap: wrap; gap: 8px; }
+.gallery-groups button { padding: 6px 16px; border: 1px solid #ddd; border-radius: 2px; background: #fff; }
+.gallery-groups button[aria-pressed='true'] { border-color: var(--global-primary-color); color: var(--global-primary-color); }
+.gallery-main > h2 { margin: 20px 0 10px; font-size: 18px; font-weight: 400; }
+.gallery-item { margin-bottom: 15px; background: #fff; border-radius: 2px; }
+.gallery-item > header { display: flex; align-items: center; justify-content: space-between; padding: 10px 15px; border-bottom: 1px solid #f2f2f2; }
+.gallery-item h3 { margin: 0; font-size: 15px; font-weight: 500; }
+.gallery-code { border: 0; background: none; color: var(--global-primary-color); }
+.gallery-view { padding: 20px 15px; overflow-x: auto; }
+.gallery-source { position: relative; border-top: 1px solid #f2f2f2; background: #fafafa; }
+.gallery-source button { position: absolute; top: 8px; right: 8px; padding: 3px 12px; border: 1px solid #ddd; border-radius: 2px; background: #fff; }
+.gallery-source pre { margin: 0; padding: 15px; overflow: auto; font: 13px/1.6 Menlo, Consolas, monospace; }
+.gallery-empty { padding: 40px; text-align: center; background: #fff; }
+@media (max-width: 900px) {
+  .gallery { flex-direction: column; align-items: stretch; }
+  .gallery-index { position: static; width: auto; }
+  .gallery-index nav { display: none; }
+}
+
+/* 個別示範需要的樣式 */
+.layout-demo :is(.layui-header, .layui-footer, .layui-side, .layui-body) { display: flex; align-items: center; justify-content: center; color: #fff; background: #16baaa; }
+.layout-demo { height: 240px; }
+.layout-demo .layui-footer { flex: none; height: 40px; }
+.loading-demo { display: flex; }
+.loading-demo > * { position: relative; flex: 1; height: 80px; min-height: 0; }
+.layout-demo .layui-side { min-height: 0; background: #2f4056; }
+.layout-demo .layui-body { min-height: 100px; background: #5fb878; }
+.slide { height: 160px; line-height: 160px; text-align: center; color: #fff; }
+.backtop-box { position: relative; }
+.backtop-scroll { height: 160px; overflow: auto; }
+.affix-frame { transform: translateZ(0); }
+.affix-scroll { height: 160px; overflow: auto; }
+.affix-frame .layui-affix { left: auto !important; }
+.watermark-demo { position: relative; height: 140px; }
