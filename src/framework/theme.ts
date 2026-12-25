@@ -124,6 +124,7 @@ export function themeVars({ logo, header, side, accent }: ThemeColors): Record<s
   return {
     '--global-primary-color': accent,
     '--global-checked-color': accent,
+    '--mini-accent-text': textOn(accent),
     '--mini-logo-bg': logo,
     '--mini-logo-text': textOn(logo),
     '--mini-header-bg': header,
