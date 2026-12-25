@@ -48,6 +48,8 @@ let frame = 0
 /** 播完把焦點還給原本的地方 */
 const opener = document.activeElement as HTMLElement | null
 onMounted(() => {
+  // 聽整個頁面:點過說明文字後焦點會跑掉,鍵盤還是要有用
+  document.addEventListener('keydown', onKey, true)
   // 換頁動畫、收合選單、捲動都會移動目標,每一格畫面都重新對準最簡單
   const follow = () => {
     locate()
@@ -57,6 +59,7 @@ onMounted(() => {
 })
 onBeforeUnmount(() => {
   cancelAnimationFrame(frame)
+  document.removeEventListener('keydown', onKey, true)
   opener?.focus?.()
 })
 
@@ -76,7 +79,7 @@ function onKey(event: KeyboardEvent) {
 </script>
 
 <template>
-  <div class="mini-guide" :class="{ 'is-center': !guide.element }" @keydown="onKey">
+  <div class="mini-guide" :class="{ 'is-center': !guide.element }">
     <div class="mini-guide-mask" @click="guide.next()" />
     <div
       v-if="guide.element" class="mini-guide-hole"

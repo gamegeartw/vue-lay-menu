@@ -92,6 +92,19 @@ it('隨時可以結束,結束也算看過,而且會收尾', async () => {
   expect(read()).toEqual(['home'])
 })
 
+it('點過說明文字、焦點跑掉後,鍵盤一樣有用', async () => {
+  await start(); await wait()
+  const key = async (name: string) => {
+    ;(document.activeElement as HTMLElement).blur()
+    document.body.dispatchEvent(new KeyboardEvent('keydown', { key: name, bubbles: true, cancelable: true }))
+    await flushPromises()
+  }
+  await key('ArrowRight'); expect(words()).toContain('第一行')
+  await key('ArrowLeft'); expect(words()).toBe('歡迎')
+  await key('Escape'); expect(tip().exists()).toBe(false)
+  expect(read()).toEqual(['home'])
+})
+
 it('右上角可以重看;沒有導覽的頁面沒有這顆按鈕', async () => {
   localStorage.setItem('g:guide', '["home"]')
   const router = await start(); await wait()
