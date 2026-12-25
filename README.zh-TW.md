@@ -1,5 +1,6 @@
 # vue-lay-menu
 
+[![CI](https://github.com/gamegeartw/vue-lay-menu/actions/workflows/ci.yml/badge.svg)](https://github.com/gamegeartw/vue-lay-menu/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![layui-vue](https://img.shields.io/badge/layui--vue-2.23-16baaa)](https://www.layui-vue.com/)
@@ -13,6 +14,8 @@
 
 給它一份選單資料,就長出整個後台外殼:左邊選單、上面選單、中間多分頁。
 用 Vue 3 和 [layui-vue](https://www.layui-vue.com/) 做的,樣子像 layuimini。
+
+**[線上示範](https://gamegeartw.github.io/vue-lay-menu/)**
 
 ![操作導覽](./docs/images/zh-Hant/guide.png)
 

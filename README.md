@@ -1,5 +1,6 @@
 # vue-lay-menu
 
+[![CI](https://github.com/gamegeartw/vue-lay-menu/actions/workflows/ci.yml/badge.svg)](https://github.com/gamegeartw/vue-lay-menu/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Vue](https://img.shields.io/badge/Vue-3.5-42b883?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![layui-vue](https://img.shields.io/badge/layui--vue-2.23-16baaa)](https://www.layui-vue.com/)
@@ -13,6 +14,8 @@
 
 Give it your menu data and get a complete admin layout: side menu, top menu, and tabbed pages.
 Built with Vue 3 and [layui-vue](https://www.layui-vue.com/), with a look similar to layuimini.
+
+**[Live demo](https://gamegeartw.github.io/vue-lay-menu/)**
 
 ![Page guide](./docs/images/en-US/guide.png)
 
